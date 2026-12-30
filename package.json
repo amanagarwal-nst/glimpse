@@ -1,0 +1,15 @@
+{
+  "name": "glimpse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A photo-sharing app: static frontend + local Node backend",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
